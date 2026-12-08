@@ -51,7 +51,7 @@ If you opt in, a crash or tracking problem sends **one note** to the developer's
 
 The error name can be a warning such as `attach_mismatch` (PitBoss's tracked cards did not match Board Game Arena's after loading the table), `duplicate_tab` (the same table is open in another tab of this browser) or `cross_device_hint` (the saved game looks like it changed in another tab, window or device). These warnings go out only if you opted in. Reports never include IP addresses.
 
-In Options, **Report webhook URL** accepts only Google Apps Script addresses. Clearing that URL stops uploads.
+To stop uploads, turn crash reports off in Options. Reports go only to the developer's Google Apps Script web app.
 
 ## What PitBoss does not do
 

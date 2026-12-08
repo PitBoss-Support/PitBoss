@@ -34,8 +34,7 @@ Settings live on the Options page (the toolbar popup's Settings link, or Setting
 - **Opponent landing lines** — Ahead
 - **Landing lines for humans** — on
 - **Lookahead search (slower)** — a deeper in-browser search after the AI's pick. It shows its own pick when they disagree. On in the current friends-beta build; turn it off here if you do not want it. It runs on your device. See [How AI works]({{ '/how-ai-works/' | relative_url }})
-- **Send crash reports** — off until you say yes
-- **Report webhook URL** — only Google Apps Script addresses are accepted; clearing it stops uploads
+- **Send crash reports** — off until you say yes. Turn this off to stop uploads. Reports go only to the developer's Google Apps Script web app; the endpoint is not user-editable
 - **Debug Logs** — off. When on, logs to the developer console and keeps the last 15 races locally
 - **Auto-show HUD on Game Start** — saved, but not used yet
 

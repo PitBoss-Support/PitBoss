@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy policy
 
-**Effective date: October 14, 2026**
+**Effective date: December 8, 2026**
 
 PitBoss is an unofficial Chrome extension for *Heat: Pedal to the Metal* on Board Game Arena. This page describes what it stores on your computer and what it may send over the network.
 
@@ -23,8 +23,10 @@ PitBoss stores the following in extension storage:
 - Garage modules seen per table
 - Your crash-report answer
 - Debug logs, only if Debug Logs is on (last 15 races)
+- A short list of recent tracking events for each table, such as page loads, tab visibility, online/offline and sync checks (up to 80 events, at most 8 KB). This list is kept even if crash reports are off
+- Your tester nickname, only if you set one (Options → Advanced)
 
-**Purge Logs** (in Options → Storage & Data) or uninstalling the extension removes this stored data.
+**Purge Logs** (in Options → Storage & Data) or uninstalling the extension removes this stored data. The tracking-event list for a table is also removed when that table's saved game state is cleared.
 
 ## Sent over the network
 
@@ -34,7 +36,7 @@ PitBoss asks once. Nothing is sent unless you say yes. You can change this in Op
 
 If you opt in, crash reports are kept for 90 days.
 
-If you opt in, a crash or card-count problem sends **one note** to the developer's Google Apps Script web app. That note contains:
+If you opt in, a crash or tracking problem sends **one note** to the developer's Google Apps Script web app. That note contains:
 
 - Type (`crash` or `warning`)
 - Error name (up to 80 characters)
@@ -43,6 +45,11 @@ If you opt in, a crash or card-count problem sends **one note** to the developer
 - Build code
 - BGA table number
 - Up to 20 recent PitBoss log lines (each up to 180 characters, with player names removed and game data replaced by a placeholder)
+- How this page attached to the table: whether the table was started fresh, restored from a save, or rebuilt, the saved and live move numbers and the gap between them, the restore-check result, and the result of a check that compares PitBoss's card counts with Board Game Arena's (numbers and short labels only)
+- The recent tracking events for that table described above (up to 80 events, at most 8 KB; numbers and short labels only, no player names, card lists or game state)
+- Your tester nickname, only if you set one in Options → Advanced. It is optional, up to 24 characters, and stored on this device only
+
+The error name can be a warning such as `attach_mismatch` (PitBoss's tracked cards did not match Board Game Arena's after loading the table), `duplicate_tab` (the same table is open in another tab of this browser) or `cross_device_hint` (the saved game looks like it changed in another tab, window or device). These warnings go out only if you opted in. Reports never include IP addresses.
 
 In Options, **Report webhook URL** accepts only Google Apps Script addresses. Clearing that URL stops uploads.
 

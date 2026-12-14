@@ -32,10 +32,16 @@ PitBoss stores the following in extension storage:
 
 The only thing PitBoss sends over the network is **crash reports**.
 
-Crash reports are on by default, including for anyone who turned them off in an earlier version. You can turn them off at any time with the "Send crash reports" switch in Options, and they then stay off. When reports are on, one JSON note goes to the developer's Google Apps Script web app: the error message, PitBoss version, BGA table number, recent PitBoss log lines (player names removed), how the page attached to the table, a short list of recent tracking events, what a lost-sync warning said, and a snapshot of the card IDs and types in your own hand, draw pile, discard, play area and engine, move numbers, the last 40 game events PitBoss handled (move numbers and card IDs only), which card IDs differ between PitBoss and the board, and, for a crash, the code location of the error. For opponents it carries card counts only, never their cards. It never carries player names, usernames or chat. Reports never include IP addresses. Reports are kept for 90 days. Before PitBoss is released publicly, reports will be switched to opt-in: off unless you say yes.
+Crash reports are on by default, including for anyone who turned them off in an earlier version. You can turn them off at any time with the "Send crash reports" switch in Options, and they then stay off. When reports are on, one JSON note goes to the developer's Google Apps Script web app: the error message, PitBoss version, BGA table number, recent PitBoss log lines (player names removed), how the page attached to the table, a short list of recent tracking events, what a lost-sync warning said, and a snapshot of the card IDs and types in your own hand, discard, play area and engine, the draw pile's size and known card types, move numbers, the last 40 game events PitBoss handled (move numbers and card IDs only), which card IDs differ between PitBoss and the board, and, for a crash, the code location of the error. For opponents it carries card counts only, never their cards. It never carries player names, usernames or chat. Reports never include IP addresses. Reports are kept for 90 days. Before PitBoss is released publicly, reports will be switched to opt-in: off unless you say yes.
 
 When reports are on, that note also includes:
 
+- When you press Reset or Reload on a lost-sync warning, the card counts at that moment
+- A random install ID made on your device, so reports from different devices can be told apart. It is stored only on your device, never synced, and deleted when you turn reports off
+- The consent version
+- Your browser and operating system name (for example "Chrome 131", "macOS")
+- The version of the bundled AI model
+- Repeated problems, counted rather than sent one by one
 - Type (`crash` or `warning`)
 - Error name (up to 80 characters)
 - Error message (up to 500 characters)

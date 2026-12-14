@@ -124,7 +124,7 @@ No. The game is analysed only in your browser using data BGA already sends for y
 
 ## Are crash reports sent automatically?
 
-No. Send crash reports stays off until you say yes. PitBoss asks once. Nothing is sent unless you opt in. You can change this in Options. If you opt in, crash reports are kept for 90 days.
+Yes. Crash reports are on by default, including for anyone who turned them off in an earlier version. You can turn them off with the "Send crash reports" switch in Options, and they then stay off. Reports are kept for 90 days.
 
 ## How do I report a bug?
 

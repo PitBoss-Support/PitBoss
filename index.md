@@ -54,5 +54,5 @@ The garage draft is the panel's Garage Module: your picks, the market, and your 
 - [Settings]({{ '/settings/' | relative_url }}) — appearance, behaviour, storage, and help
 - [FAQ]({{ '/faq/' | relative_url }}) — common questions and troubleshooting
 - [Known limitations]({{ '/known-limitations/' | relative_url }}) — what the beta does not do yet
-- [Privacy policy]({{ '/privacy/' | relative_url }}) — what stays in your browser, and what is sent if you opt in
+- [Privacy policy]({{ '/privacy/' | relative_url }}) — what stays in your browser. Crash reports are on by default, including for anyone who turned them off earlier; turn them off with the "Send crash reports" switch in Options and they stay off
 - [Support / Contact]({{ '/support/' | relative_url }}) — email and GitHub Issues

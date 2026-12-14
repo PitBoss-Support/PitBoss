@@ -1,12 +1,12 @@
 ---
 title: Privacy policy
-description: PitBoss analyses your Heat table in the browser. Crash reports are sent only if you opt in.
+description: PitBoss analyses your Heat table in the browser. Crash reports are on by default. You can turn them off in Options.
 permalink: /privacy/
 ---
 
 # Privacy policy
 
-**Effective date: December 8, 2026**
+**Effective date: December 13, 2026**
 
 PitBoss is an unofficial Chrome extension for *Heat: Pedal to the Metal* on Board Game Arena. This page describes what it stores on your computer and what it may send over the network.
 
@@ -30,13 +30,11 @@ PitBoss stores the following in extension storage:
 
 ## Sent over the network
 
-The only thing PitBoss sends over the network is **crash reports**, and only if you opt in.
+The only thing PitBoss sends over the network is **crash reports**.
 
-PitBoss asks once. Nothing is sent unless you say yes. You can change this in Options (**Send crash reports** is off until you say yes).
+Crash reports are on by default, including for anyone who turned them off in an earlier version. You can turn them off at any time with the "Send crash reports" switch in Options, and they then stay off. When reports are on, one JSON note goes to the developer's Google Apps Script web app: the error message, PitBoss version, BGA table number, recent PitBoss log lines (player names removed), how the page attached to the table, a short list of recent tracking events, what a lost-sync warning said, and a snapshot of the card IDs and types in your own hand, draw pile, discard, play area and engine, move numbers, the last 40 game events PitBoss handled (move numbers and card IDs only), which card IDs differ between PitBoss and the board, and, for a crash, the code location of the error. For opponents it carries card counts only, never their cards. It never carries player names, usernames or chat. Reports never include IP addresses. Reports are kept for 90 days. Before PitBoss is released publicly, reports will be switched to opt-in: off unless you say yes.
 
-If you opt in, crash reports are kept for 90 days.
-
-If you opt in, a crash or tracking problem sends **one note** to the developer's Google Apps Script web app. That note contains:
+When reports are on, that note also includes:
 
 - Type (`crash` or `warning`)
 - Error name (up to 80 characters)
@@ -49,16 +47,16 @@ If you opt in, a crash or tracking problem sends **one note** to the developer's
 - The recent tracking events for that table described above (up to 80 events, at most 8 KB; numbers and short labels only, no player names, card lists or game state)
 - Your tester nickname, only if you set one in Options → Advanced. It is optional, up to 24 characters, and stored on this device only
 
-The error name can be a warning such as `attach_mismatch` (PitBoss's tracked cards did not match Board Game Arena's after loading the table), `duplicate_tab` (the same table is open in another tab of this browser) or `cross_device_hint` (the saved game looks like it changed in another tab, window or device). These warnings go out only if you opted in. Reports never include IP addresses.
+The error name can be a warning such as `attach_mismatch` (PitBoss's tracked cards did not match Board Game Arena's after loading the table), `duplicate_tab` (the same table is open in another tab of this browser) or `cross_device_hint` (the saved game looks like it changed in another tab, window or device). These warnings go out when reports are on. Reports never include IP addresses.
 
-To stop uploads, turn crash reports off in Options. Reports go only to the developer's Google Apps Script web app.
+Reports go only to the developer's Google Apps Script web app.
 
 ## What PitBoss does not do
 
 - No accounts
 - No ads
 - No selling of data
-- No analytics beyond the optional crash reports described above
+- No analytics beyond the crash reports described above
 
 ## Contact
 

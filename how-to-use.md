@@ -109,4 +109,4 @@ Lost sync or wrong card counts are usually caused by playing from another device
 
 ## Toolbar popup {#toolbar-popup}
 
-The toolbar popup shows table ID, gear, turn, and deck size — or `No active game`. It also has links to Settings, BGA, and Report a bug, and the crash-report question.
+The toolbar popup shows table ID, gear, turn, and deck size — or `No active game`. It also has links to Settings, BGA, and Report a bug. Crash reports are on by default, including for anyone who turned them off in an earlier version. Turn them off with the "Send crash reports" switch in Options, and they stay off.

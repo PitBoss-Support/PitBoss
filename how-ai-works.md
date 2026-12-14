@@ -18,6 +18,6 @@ No game state is uploaded to a PitBoss or HeatAI server for analysis.
 
 ## Crash reports
 
-Crash reports are sent only if you opt in. PitBoss asks once. Nothing is sent unless you say yes. If you opt in, reports are kept for 90 days.
+Crash reports are on by default, including for anyone who turned them off in an earlier version. You can turn them off with the "Send crash reports" switch in Options, and they then stay off. Reports are kept for 90 days.
 
 The full account of what stays on your computer, and what a crash report contains, is in the [privacy policy]({{ '/privacy/' | relative_url }}).
